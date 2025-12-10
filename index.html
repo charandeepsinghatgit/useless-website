@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Useless Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Welcome to the Useless Website 🎉</h1>
+        <p class="subtitle">A purposefully pointless corner of the internet</p>
+        
+        <section class="feature">
+            <h2>Random Button</h2>
+            <button id="randomBtn" onclick="randomButtonClick()">Click Me (Nothing Happens)</button>
+            <p id="randomText"></p>
+        </section>
+
+        <section class="feature">
+            <h2>Useless Counter</h2>
+            <p>Current count: <span id="counter">0</span></p>
+            <button onclick="incrementCounter()">Count to Nothing</button>
+        </section>
+
+        <section class="feature">
+            <h2>Magic Color Ball</h2>
+            <div id="colorBall" class="color-ball"></div>
+            <button onclick="changeColor()">Shake the Ball</button>
+        </section>
+
+        <section class="feature">
+            <h2>The Spinning Logo</h2>
+            <div class="spinner">🌀</div>
+        </section>
+
+        <section class="feature">
+            <h2>Useless Facts</h2>
+            <button onclick="showUselessFact()">Tell Me Nothing</button>
+            <p id="factText" class="fact-text"></p>
+        </section>
+
+        <footer>
+            <p>Made with ❌ purpose | Est. 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

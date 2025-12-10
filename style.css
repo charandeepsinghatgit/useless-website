@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00, #00ff00);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff00ff;
+    font-size: 3em;
+    margin-bottom: 10px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.feature {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f0f0f0;
+    border-radius: 15px;
+    border: 3px dashed #ff00ff;
+}
+
+h2 {
+    color: #00aaff;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+button {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+button:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#randomText, #factText {
+    color: #ff00ff;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+#counter {
+    font-weight: bold;
+    color: #ff6b6b;
+    font-size: 1.5em;
+}
+
+.color-ball {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #ff6b6b;
+    margin: 20px auto;
+    box-shadow: 0 0 30px rgba(255, 107, 107, 0.6);
+    animation: ballPulse 1.5s infinite;
+}
+
+@keyframes ballPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.spinner {
+    font-size: 4em;
+    animation: spin 2s linear infinite;
+    display: inline-block;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+footer {
+    margin-top: 30px;
+    color: #999;
+    font-size: 0.9em;
+}
+
+.fact-text {
+    background: #fff0ff;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
